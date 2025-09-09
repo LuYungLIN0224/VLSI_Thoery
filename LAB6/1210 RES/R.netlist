@@ -1,0 +1,4 @@
+****
+.subckt R a b
+R1 a b 1k
+.ends
